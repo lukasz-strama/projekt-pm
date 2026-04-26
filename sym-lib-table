@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "80C51GB")(type "KiCad")(uri "C:/Users/lukasz/Documents/80C51GB/80C51GB.kicad_sym")(options "")(descr ""))
+)
